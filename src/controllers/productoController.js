@@ -1,7 +1,7 @@
 // Cambiar esta línea según el momento del taller:
 // const Producto = require('../models/productoModelJson');
-const Producto = require('../models/productoModelSqlite');
-// const Producto = require('../models/productoModelMysql');
+// const Producto = require('../models/productoModelSqlite');
+const Producto = require('../models/productoModelMysql');
 
 const listar = async (req, res) => {
   try {
